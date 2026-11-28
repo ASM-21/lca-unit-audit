@@ -1,0 +1,31 @@
+processes: 962  exchanges: 58612
+exchanges in a non-reference property with factor != 1: 561 (0.96%) in 281 processes
+non-reference property with factor 1 (harmless): 4; unresolved: 30006
+    294  reference 'Mass', recorded in 'Volume'
+         e.g. Calcium carbonate, ground, 20 micron, at plant | Petroleum refined, to material use, at r | 0.0121216186456756 l | factor 0.001351 -> off by 740x
+         e.g. Electricity, natural gas, at power plant | Natural gas, production mixture, to ener | 0.29829 m3 | factor 1.357 -> off by 0.7369x
+         e.g. Single-ply, white, polyester reinforced PVC roofing membrane | Water | 2.0885326e-06 m3 | factor 0.001 -> off by 1000x
+    239  reference 'Mass', recorded in 'Energy'
+         e.g. Transport, single unit truck, long-haul, diesel powered, Wes | Diesel, dispensed at pump | 1050.4708055058093 btu | factor 42.6 -> off by 0.02347x
+         e.g. Transport, combination truck, short-haul, gasoline powered,  | Gasoline, dispensed at pump | 902.5544010365858 btu | factor 46.4 -> off by 0.02155x
+         e.g. Transport, single unit truck, short-haul, diesel powered, So | Diesel, dispensed at pump | 1153.3830900099267 btu | factor 42.6 -> off by 0.02347x
+      8  reference 'Mass', recorded in 'Net calorific value'
+         e.g. Steel, stainless 304, scrap | Uranium | 3.17959753605688 MJ | factor 5e+05 -> off by 2e-06x
+         e.g. Aluminum, secondary ingot, at plant | Uranium | 540.17 MJ | factor 5e+05 -> off by 2e-06x
+         e.g. Aluminum, primary ingot, at plant | Uranium | 2.5654 MJ | factor 5e+05 -> off by 2e-06x
+      8  reference 'Volume', recorded in 'Energy'
+         e.g. Acetic acid, at plant | Natural gas, combusted in industrial boi | 0.18841 MJ | factor 38.62 -> off by 0.02589x
+         e.g. Sulfuric acid, at plant | Natural gas, combusted in industrial boi | 1.97706701940035 MJ | factor 38.62 -> off by 0.02589x
+         e.g. Polyethylene terephthalate, PET, virgin resin, at plant | Natural gas, combusted in industrial boi | 0.016 MJ | factor 38.62 -> off by 0.02589x
+      4  reference 'Energy', recorded in 'Mass'
+         e.g. Single-ply, white, polyester reinforced PVC roofing membrane | Hydrogen | 4.4881243e-05 kg | factor 0.007 -> off by 142.9x
+         e.g. Single-ply, white, polyester reinforced PVC roofing membrane | Hydrogen | 3.6516099e-05 kg | factor 0.007 -> off by 142.9x
+         e.g. Single-ply, white, polyester reinforced PVC roofing membrane | Hydrogen | 6.8276225e-05 kg | factor 0.007 -> off by 142.9x
+      4  reference 'Mass', recorded in 'Radioactivity'
+         e.g. Asphalt binder, no additives, consumption mix, at terminal,  | Uranium | 9.11654042942781e-09 kBq | factor 1.2e+04 -> off by 8.333e-05x
+         e.g. Asphalt binder, 3.5% styrene-butadiene-styrene (SBS), consum | Uranium | 1.22457420512309e-08 kBq | factor 1.2e+04 -> off by 8.333e-05x
+         e.g. Asphalt binder, 8% ground rubber tire (GRT), consumption mix | Uranium | 8.54293197934028e-09 kBq | factor 1.2e+04 -> off by 8.333e-05x
+      4  reference 'Volume', recorded in 'Mass'
+         e.g. Dispensing of diesel, at pump | Diesel, at refinery | 1.0 t | factor 867.3 -> off by 0.001153x
+         e.g. Scanner, department, S3120 Max, S3140 Max | Gasoline, at refinery | 1.5 kg | factor 739.1 -> off by 0.001353x
+         e.g. Dispensing of gasoline, at pump | Gasoline, at refinery | 1.0 t | factor 739.1 -> off by 0.001353x

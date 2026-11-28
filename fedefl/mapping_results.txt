@@ -1,0 +1,37 @@
+mapping | source flow | source unit | factor | target flow | target unit
+EIA_MER | Primary energy - nuclear | MJ | 2.00E-06 | Uranium | kg
+ImpactWorld+ | Uranium ore, 1.11 GJ per kg | kg | 1100.0 | Uranium ore | MJ
+NETL_model | Uranium, in ground | kg | 500000.0 | Uranium ore | MJ
+ReCiPe2016 | U-238a | kBq | 8.3e-05 | Uranium | kg
+SIT | Methane | MMT | 1000000000 | Methane | kg
+USLCIv2019Q4 | Coalbed methane (in MJ) | MJ | 0.018000000000000002 | Methane | kg
+USLCIv2019Q4 | Energy, from uranium | MJ | 1.0 | Uranium ore | MJ
+USLCIv2019Q4 | Oil sand (10% bitumen) (in MJ) | MJ | 1.0 | Oil sand | MJ
+USLCIv2019Q4 | Oil sand (100% bitumen) (in MJ) | MJ | 1.0 | Oil sand | MJ
+USLCIv2019Q4 | Pit Methane (in MJ) | MJ | 0.018000000000000002 | Methane | kg
+USLCIv2019Q4 | Uranium | kBq | 8.329999999999999e-05 | Uranium | kg
+USLCIv2019Q4 | Uranium natural (in MJ) | MJ | 0.000002 | Uranium | kg
+USLCIv2019Q4 | Uranium-238 | kBq | 8.329999999999999e-05 | Uranium | kg
+eLCI | Coalbed methane (in MJ) | MJ | 0.018002 | Methane | kg
+eLCI | Crude sand oil Canada [Crude oil products] | kg | 44.444444 | Oil sand | MJ
+eLCI | Oil sand (10% bitumen) (in MJ) | MJ | 1 | Oil sand | MJ
+eLCI | Oil sand (10% bitumen) (in MJ) [Crude oil (resource)] | MJ | 1.099307159 | Oil sand | MJ
+eLCI | Oil sand (100% bitumen) (in MJ) | MJ | 1 | Oil sand | MJ
+eLCI | Oil sand (100% bitumen) (in MJ) [Crude oil (resource)] | MJ | 1.099307159 | Oil sand | MJ
+eLCI | Pit Methane (in MJ) | MJ | 0.018002 | Methane | kg
+eLCI | Uranium (U238) [Radioactive emissions to fresh water] | kBq | 8.30E-05 | Uranium | kg
+eLCI | Uranium (U238) [Radioactive emissions to sea water] | kBq | 8.30E-05 | Uranium | kg
+eLCI | Uranium (total) [Radioactive emissions to air] | kBq | 8.30E-05 | Uranium | kg
+eLCI | Uranium [Radioactive emissions to industrial soil] | kBq | 8.30E-05 | Uranium | kg
+eLCI | Uranium natural (in MJ) | MJ | 2.00E-06 | Uranium | kg
+eLCI | Uranium natural (in MJ) [Uranium (resource)] | MJ | 2.00E-06 | Uranium | kg
+eLCI | Uranium-238 | kBq | 8.30E-05 | Uranium | kg
+openLCA | Energy, from uranium | MJ | 1.0 | Uranium ore | MJ
+openLCA | Oil sand (10% bitumen) (in MJ) | MJ | 1.0 | Oil sand | MJ
+openLCA | Oil sand (100% bitumen) (in MJ) | MJ | 1.0 | Oil sand | MJ
+openLCA | Pit Methane (in MJ) | MJ | 0.018000000000000002 | Methane | kg
+openLCA | Pit gas | m3 | 0.549451 | Methane | kg
+openLCA | Uranium | MJ | 2e-06 | Uranium | kg
+openLCA | Uranium | kBq | 8.3e-05 | Uranium | kg
+openLCA | Uranium ore, 1.11 GJ per kg | kg | 1110.0 | Uranium ore | MJ
+openLCA | Uranium-238 | kBq | 8.329999999999999e-05 | Uranium | kg

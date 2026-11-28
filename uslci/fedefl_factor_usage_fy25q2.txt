@@ -1,0 +1,8 @@
+  65 exchanges in  29 processes | Methane | property Mass | unit kg | reference property: True
+  20 exchanges in   4 processes | Potassium-40 | property Radioactivity | unit Bq | reference property: True
+  27 exchanges in   9 processes | Potassium-40 | property Radioactivity | unit kBq | reference property: True
+   8 exchanges in   4 processes | Silver-110 | property Radioactivity | unit Bq | reference property: True
+  26 exchanges in  22 processes | Silver-110 | property Radioactivity | unit kBq | reference property: True
+ 115 exchanges in  37 processes | Uranium | property Mass | unit kg | reference property: True
+   8 exchanges in   8 processes | Uranium | property Net calorific value | unit MJ | reference property: False
+   4 exchanges in   4 processes | Uranium | property Radioactivity | unit kBq | reference property: False

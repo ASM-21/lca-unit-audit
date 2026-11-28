@@ -1,0 +1,25 @@
+exposed exchanges checked against bw2io output: 1070
+Methylene diphenyl diisocyanate, MDI; at plant, mass and ele | Water
+   raw 0.00233 m3 -> openLCA 2.33 kg, bw2io 0.00233 kg (bw2io/correct = 0.001)
+Methylene diphenyl diisocyanate, MDI; at plant, mass alloc | Water
+   raw 0.00233 m3 -> openLCA 2.33 kg, bw2io 0.00233 kg (bw2io/correct = 0.001)
+Calcium carbonate, ground, 20 micron, at plant | Petroleum refined, to material use, at r
+   raw 0.0121216 l -> openLCA 0.00897 kg, bw2io 1.21216e-05 kg (bw2io/correct = 0.001351)
+distinct flow x property ratios (bw2io/correct):
+     3.45e-15  Manganese-54 recorded in Mass
+      2.7e-11  Radium-226 recorded in Mass
+        5e+05  Uranium recorded in Net calorific value
+      1.2e+04  Uranium recorded in Radioactivity
+    0.0009756  Water, saline recorded in Volume
+        0.001  Water recorded in Volume
+        0.001  Treated drinking water, at plant recorded in Volume
+        0.001  Water, fresh recorded in Volume
+     0.001351  Petroleum refined, to material use, at refinery recorded in Volume
+        739.1  Gasoline, at refinery recorded in Mass
+        0.007  Hydrogen recorded in Mass
+         20.7  Hardwood recorded in Energy
+         20.2  Wood recorded in Energy
+         19.8  Softwood recorded in Energy
+        16.83  Biomass recorded in Energy
+        1.357  Natural gas, production mixture, to material use recorded in Volume
+        1.357  Natural gas, production mixture, to energy use recorded in Volume

@@ -1,0 +1,99 @@
+flag,from,to,multiplier,pint_value,rel_diff
+OK,PJ,megajoule,1000000000.0,1e+09,+0.0000%
+OK,J,megajoule,1e-06,1e-06,+0.0000%
+NOT_ALGEBRA,Nm3 Europe,megajoule,37.5,,
+OK,Bt,megajoule,0.001055696,0.00105506,+0.0607%
+OK,kilojoule,megajoule,0.001,0.001,+0.0000%
+NOT_ALGEBRA,kg-NL,megajoule,42.4,,
+NOT_ALGEBRA,Nm3-Russia,megajoule,36.4,,
+NOT_ALGEBRA,Nm3-DZ,megajoule,38.5,,
+NOT_ALGEBRA,Nm3-GB,megajoule,37.0,,
+NOT_ALGEBRA,Nm3 - NG,megajoule,38.5,,
+NOT_ALGEBRA,Nm3- Italy,megajoule,33.85,,
+NOT_ALGEBRA,Nm3 F-v6,megajoule,36.894,,
+NOT_ALGEBRA,kg-DZ,megajoule,49.7,,
+DIM,kWp,megajoule,3.6,,
+NOT_ALGEBRA,kg-DE,megajoule,45.9,,
+OK,gigajoule,megajoule,1000.0,1000,+0.0000%
+OK,kcal,megajoule,0.0041855,0.004184,+0.0359%
+NOT_ALGEBRA,kg-RU,megajoule,49.3,,
+NOT_ALGEBRA,kg-NO,megajoule,56.6,,
+OK,TJ,megajoule,1000000.0,1e+06,+0.0000%
+NOT_ALGEBRA,Nm3-DE,megajoule,35.0,,
+NOT_ALGEBRA,Nm3 FR,megajoule,37.09,,
+NOT_ALGEBRA,Nm3 - EG,megajoule,38.5,,
+NOT_ALGEBRA,Nm3-NL,megajoule,34.9,,
+NOT_ALGEBRA,kg-GB,megajoule,47.0,,
+NOT_ALGEBRA,NM3-Norway,megajoule,40.8,,
+OK,cal,megajoule,4.19e-06,4.184e-06,+0.1434%
+OK,MWh,kilowatt hour,1000.0,1000,+0.0000%
+OK,TWh,kilowatt hour,1000000000.0,1e+09,+0.0000%
+OK,watt hour,kilowatt hour,0.001,0.001,+0.0000%
+OK,GWh,kilowatt hour,1000000.0,1e+06,+0.0000%
+OK,gram,kilogram,0.001,0.001,+0.0000%
+OK,t,kilogram,1000.0,1000,+0.0000%
+NOT_ALGEBRA,tMS,kilogram,1000.0,,
+OK,lb,kilogram,0.4535924,0.453592,+0.0000%
+OK,T,kilogram,1000.0,1000,+0.0000%
+OK,tn.sh,kilogram,907.1848,907.185,+0.0000%
+NOT_ALGEBRA,tMB,kilogram,1000.0,,
+OK,pg,kilogram,1e-15,1e-15,+0.0000%
+OK,mg,kilogram,1e-06,1e-06,+0.0000%
+OK,kton,kilogram,1000000.0,1e+06,+0.0000%
+OK,oz,kilogram,0.02834952,0.0283495,-0.0000%
+OK,?g,kilogram,1e-09,1e-09,+0.0000%
+OK,μg,kilogram,1e-09,1e-09,+0.0000%
+OK,tn.lg,kilogram,1016.047,1016.05,+0.0000%
+NOT_ALGEBRA,tOM,kilogram,1000.0,,
+OK,Mtn,kilogram,1000000000.0,1e+09,+0.0000%
+OK,ton,kilogram,1000.0,1000,+0.0000%
+OK,ng,kilogram,1e-12,1e-12,-0.0000%
+OK,yard,meter,0.9144,0.9144,+0.0000%
+OK,inch,meter,0.0254,0.0254,+0.0000%
+OK,mm,meter,0.001,0.001,+0.0000%
+OK,dm,meter,0.1,0.1,+0.0000%
+WRONG,Nautic mil,meter,1547.896,1852,-16.4203%
+OK,mile,meter,1609.35,1609.34,+0.0004%
+OK,cm,meter,0.01,0.01,+0.0000%
+OK,ft,meter,0.3048,0.3048,+0.0000%
+OK,?m,meter,1e-06,1e-06,+0.0000%
+OK,μm,meter,1e-06,1e-06,+0.0000%
+OK,miy,meter-year,1609.35,1609.34,+0.0004%
+OK,kmy,meter-year,1000.0,1000,+0.0000%
+OK,dm3,cubic meter,0.001,0.001,-0.0000%
+OK,cu.in,cubic meter,1.638706e-05,1.63871e-05,-0.0000%
+OK,cuft,cubic meter,0.02831685,0.0283168,+0.0000%
+OK,mm3,cubic meter,1e-09,1e-09,+0.0000%
+OK,gal*,cubic meter,0.003785412,0.00378541,+0.0000%
+OK,cu.yd,cubic meter,0.7645549,0.764555,+0.0000%
+OK,cm3,cubic meter,1e-06,1e-06,-0.0000%
+OK,l*day,cubic meter-year,2.7397e-06,2.73785e-06,+0.0675%
+OK,cm3y,cubic meter-year,1e-06,1e-06,-0.0000%
+OK,m3day,cubic meter-year,0.0027397,0.00273785,+0.0675%
+OK,sq.mi,square meter,2589988.0,2.58999e+06,-0.0000%
+OK,sq.ft,square meter,0.09290304,0.092903,+0.0000%
+OK,sq.in,square meter,0.00064516,0.00064516,+0.0000%
+OK,sq.yd,square meter,0.8361273,0.836127,-0.0000%
+OK,cm2,square meter,0.0001,0.0001,+0.0000%
+OK,km2,square meter,1000000.0,1e+06,+0.0000%
+OK,dm2,square meter,0.01,0.01,-0.0000%
+OK,acre,square meter,4046.856,4046.86,-0.0000%
+OK,mm2,square meter,1e-06,1e-06,+0.0000%
+OK,mm2a,square meter-year,1e-06,1e-06,+0.0000%
+OK,ha a,square meter-year,10000.0,10000,+0.0000%
+OK,cm2a,square meter-year,0.0001,0.0001,+0.0000%
+OK,km2a,square meter-year,1000000.0,1e+06,+0.0000%
+OK,nBq,kilo Becquerel,1e-12,1e-12,-0.0000%
+OK,Becquerel,kilo Becquerel,0.001,0.001,+0.0000%
+OK,MBq,kilo Becquerel,1000.0,1000,+0.0000%
+OK,?Bq,kilo Becquerel,1e-09,1e-09,+0.0000%
+OK,μBq,kilo Becquerel,1e-09,1e-09,+0.0000%
+OK,mBq,kilo Becquerel,1e-06,1e-06,+0.0000%
+WRONG,s,hour,3600.0,0.000277778,+1295999900.0000%
+WRONG,day,hour,0.041666666666666664,24,-99.8264%
+WRONG,year,hour,0.00011407958876589842,8766,-100.0000%
+WRONG,min,hour,60.0,0.0166667,+359900.0000%
+OK,pmi,person kilometer,1.60935,1.60934,+0.0004%
+OK,kilogram kilometer,ton kilometer,0.001,0.001,+0.0000%
+OK,tmi*,ton kilometer,1.45997,1.45997,-0.0002%
+OK,ktkm,ton kilometer,1000.0,1000,+0.0000%

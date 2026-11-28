@@ -1,0 +1,29 @@
+processes: 666  exchanges: 50260
+exchanges in a non-reference property with factor != 1: 1070 (2.13%) in 71 processes
+non-reference property with factor 1 (harmless): 4; unresolved: 0
+   1017  reference 'Mass', recorded in 'Volume'
+         e.g. Calcium carbonate, ground, 20 micron, at plant | Petroleum refined, to material use, at r | 0.0121216186456756 l | factor 0.001351 -> off by 740x
+         e.g. Methylene diphenyl diisocyanate, MDI; at plant, mass and ele | Water | 0.00233 m3 | factor 0.001 -> off by 1000x
+         e.g. Polystyrene, high impact, HIPS, resin; at plant | Water | 0.00032 m3 | factor 0.001 -> off by 1000x
+     25  reference 'Mass', recorded in 'Energy'
+         e.g. Steel; hot-dip galvanised coil, at plant | Biomass | 4.61678e-07 MJ | factor 16.83 -> off by 0.05941x
+         e.g. Single-ply, white, polyester reinforced PVC roofing membrane | Hardwood | 0.007746362 MJ | factor 20.7 -> off by 0.04831x
+         e.g. Single-ply, white, polyester reinforced PVC roofing membrane | Softwood | 0.013207159 MJ | factor 19.8 -> off by 0.05051x
+      8  reference 'Mass', recorded in 'Net calorific value'
+         e.g. Steel, stainless 304, scrap | Uranium | 3.17959753605688 MJ | factor 5e+05 -> off by 2e-06x
+         e.g. Aluminum, secondary ingot, at plant | Uranium | 540.17 MJ | factor 5e+05 -> off by 2e-06x
+         e.g. Aluminum, primary ingot, at plant | Uranium | 2.5654 MJ | factor 5e+05 -> off by 2e-06x
+      8  reference 'Energy', recorded in 'Mass'
+         e.g. Single-ply, white, polyester reinforced PVC roofing membrane | Hydrogen | 4.4881243e-05 kg | factor 0.007 -> off by 142.9x
+         e.g. Single-ply, white, polyester reinforced PVC roofing membrane | Hydrogen | 6.1628365e-05 kg | factor 0.007 -> off by 142.9x
+         e.g. Single-ply, white, polyester reinforced PVC roofing membrane | Hydrogen | 3.6516099e-05 kg | factor 0.007 -> off by 142.9x
+      8  reference 'Mass', recorded in 'Radioactivity'
+         e.g. Asphalt binder, no additives, consumption mix, at terminal,  | Uranium | 9.11654042942781e-09 kBq | factor 1.2e+04 -> off by 8.333e-05x
+         e.g. Asphalt binder, no additives, consumption mix, at terminal,  | Uranium | 5.436806336513287e-06 kBq | factor 1.2e+04 -> off by 8.333e-05x
+         e.g. Asphalt binder, 3.5% styrene-butadiene-styrene (SBS), consum | Uranium | 1.22457420512309e-08 kBq | factor 1.2e+04 -> off by 8.333e-05x
+      3  reference 'Radioactivity', recorded in 'Mass'
+         e.g. Crude oil, on-shore domestic, at extraction | Radium-226 | 1.4574e-16 kg | factor 2.7e-11 -> off by 3.704e+10x
+         e.g. Crude oil, on-shore import, at extraction | Radium-226 | 1.46e-16 kg | factor 2.7e-11 -> off by 3.704e+10x
+         e.g. Steel; hot rolled coil, at plant | Manganese-54 | 3.65724e-15 kg | factor 3.45e-15 -> off by 2.899e+14x
+      1  reference 'Volume', recorded in 'Mass'
+         e.g. Scanner, department, S3120 Max, S3140 Max | Gasoline, at refinery | 1.5 kg | factor 739.1 -> off by 0.001353x
