@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "lca-unit-audit: unit-conversion checks across the open LCA stack"
+message: "If you use these results, please cite them."
+type: software
+authors:
+  - family-names: "Morrissey"
+    given-names: "Andrew"
+    orcid: "https://orcid.org/0009-0004-8758-2687"
+license: Apache-2.0
+repository-code: "https://github.com/ASM-21/lca-unit-audit"
+keywords:
+  - life cycle assessment
+  - unit conversion
+  - brightway
+  - USLCI
+  - federal elementary flow list
+  - data quality
+abstract: >-
+  Tests every table that converts units on the way into an LCA result in
+  brightway2-io, the Federal Elementary Flow List and USLCI against oracles
+  that do not share their assumptions (pint, half-life and atomic mass, the
+  ideal gas law). Found inverted time factors, a power unit converted to
+  energy and an unapplied flow property factor in brightway2-io (all fixed
+  upstream), and several questionable alternate-unit factors in FEDEFL.
