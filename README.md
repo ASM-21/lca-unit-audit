@@ -66,8 +66,16 @@ python tools/recheck.py --uslci <extracted FY24 Q1 JSON-LD folder> \
 
 Last run Dec 23, 2026, from fresh downloads: all four checks pass, and on
 bw2io `main` the four time rows and the nautical mile row are corrected and
-the `kWp` row is gone. The pint and radioactivedecay oracles were not rerun
-that day.
+the `kWp` row is gone. The same day, with pint 0.26.2, radioactivedecay 0.6.1
+and bw2io 0.9.17 installed, `audit_units_table.py` (on the f2514e8 table),
+`fedefl_radionuclides.py` and `repro_bug4.py` also reproduced their committed
+files exactly.
+
+The fixes are on bw2io `main` but not yet in a PyPI release: bw2io 0.9.17, the
+newest on PyPI on Dec 23, 2026, still has all five wrong table rows, the `kWp`
+row, and the JSON-LD factor bug (1,070 of 1,070 exposed USLCI exchanges still
+import wrong). Anyone installing from PyPI should check their SimaPro time
+units and JSON-LD water amounts until the next release.
 
 ## Citing
 
