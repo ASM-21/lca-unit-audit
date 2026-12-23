@@ -1,0 +1,23 @@
+lca-unit-audit
+Copyright 2026 Andrew Morrissey
+
+The scripts in this repository are licensed under the Apache License 2.0
+(see LICENSE).
+
+The committed result files contain short extracts (unit names, conversion
+factors, flow and process names, amounts) from the third-party sources below.
+They keep their own licenses.
+
+- brightway2-io, Copyright (c) 2016 Chris Mutel and Paul Scherrer Institut.
+  BSD 3-Clause License. https://github.com/brightway-lca/brightway2-io
+  Audited at commit f2514e8 (bw2io/units.py, DEFAULT_UNITS_CONVERSION).
+- Federal LCA Commons Elementary Flow List (fedelemflowlist),
+  Copyright (c) 2021 U.S. EPA. MIT License.
+  https://github.com/FLCAC-admin/fedelemflowlist (commit 269319e).
+- U.S. Life Cycle Inventory (USLCI) JSON-LD releases,
+  Copyright (c) 2017 uslci-admin. MIT License.
+  https://github.com/FLCAC-admin/uslci-content (dev branch, downloads/).
+
+Oracles: pint (BSD-3-Clause) and radioactivedecay (MIT), with ICRP-107
+half-lives and AME2020 atomic masses, are used at run time and are not
+redistributed here.
