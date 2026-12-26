@@ -20,6 +20,13 @@ Unit-conversion checks across the open LCA stack: Brightway's importer (bw2io), 
 
 Calorie, kcal and Btu differ from pint by 0.04% to 0.14% because those units have several definitions; they are noted, not flagged.
 
+Every count, factor and multiple in this table and in the layout table below is
+derived in [`findings_numbers.txt`](findings_numbers.txt) by
+`tools/findings_numbers.py`, from the committed result files and the pinned
+inputs (methane volume per kg from the ideal gas law with the ISO 6976
+compression factor). The other numbers are identifiers: brightway2-io #360 to
+#363, fedelemflowlist #236, dates, commit hashes and package versions.
+
 ## Layout
 
 | Folder | Script | What it checks | Output |
@@ -40,6 +47,7 @@ python fedefl/fedefl_radionuclides.py <fedelemflowlist>/fedelemflowlist/input/Ch
 python fedefl/check_mappings.py <fedelemflowlist>/fedelemflowlist/flowmapping
 python uslci/count_bug4.py <extracted USLCI JSON-LD folder>
 python uslci/repro_bug4.py <extracted USLCI JSON-LD folder>
+python tools/findings_numbers.py --uslci <extracted FY24 Q1 JSON-LD folder> --fedefl <fedelemflowlist checkout> > findings_numbers.txt
 ```
 
 ## Data versions
@@ -52,8 +60,8 @@ python uslci/repro_bug4.py <extracted USLCI JSON-LD folder>
 ## Recheck without installing anything
 
 `tools/recheck.py` uses only the standard library. It reruns the three
-stdlib scripts and compares their output with the committed files byte for
-byte, checks every multiplier in `bw2io/units_table_results.csv` against the
+stdlib scripts and `tools/findings_numbers.py` and compares their output with
+the committed files byte for byte, checks every multiplier in `bw2io/units_table_results.csv` against the
 table it was computed from, and, given a later `bw2io/units.py`, says which
 flagged rows have since changed. It reads the bw2io table with a small
 arithmetic evaluator over the parsed source, so no upstream code is run.
@@ -70,6 +78,11 @@ the `kWp` row is gone. The same day, with pint 0.26.2, radioactivedecay 0.6.1
 and bw2io 0.9.17 installed, `audit_units_table.py` (on the f2514e8 table),
 `fedefl_radionuclides.py` and `repro_bug4.py` also reproduced their committed
 files exactly.
+
+Rerun Dec 26, 2026, on the same pinned inputs: every committed result file
+reproduced (`audit_units_table.py` apart from a bw2io import warning that the
+logger prints to stdout), and all five `recheck.py` checks pass, including the
+new `findings_numbers.txt` check.
 
 The fixes are on bw2io `main` but not yet in a PyPI release: bw2io 0.9.17, the
 newest on PyPI on Dec 23, 2026, still has all five wrong table rows, the `kWp`

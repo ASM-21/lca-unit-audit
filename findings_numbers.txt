@@ -1,0 +1,25 @@
+# Numbers in the README findings and layout tables, from tools/findings_numbers.py
+bw2io DEFAULT_UNITS_CONVERSION rows: 98
+  unit algebra (checked against pint): 77
+  heating value or dry-matter rows (NOT_ALGEBRA): 21
+  flags: DIM 1, NOT_ALGEBRA 21, OK 71, WRONG 5
+  s -> hour: bw2io 3600, pint 0.000277778, off by 1.296e+07x (1.3e+07x)
+  min -> hour: bw2io 60, pint 0.0166667, off by 3600x (3.6e+03x)
+  day -> hour: bw2io 0.0416667, pint 24, off by 576x (5.8e+02x)
+  year -> hour: bw2io 0.00011408, pint 8766, off by 7.684e+07x (7.7e+07x)
+  kWp -> megajoule multiplier 3.6: 3 kWp becomes 10.8 MJ (flag DIM)
+  Nautic mil: 1547.9 m vs pint 1852 m (-16.4203%)
+FEDEFL kg-per-kBq rows checked: 67 (CHECK 56, NODATA 1, OK 8, WRONG 2)
+USLCI FY24 Q1 (count_bug4.py): processes: 666  exchanges: 50260 | exchanges in a non-reference property with factor != 1: 1070 (2.13%) in 71 processes
+  exposed exchanges recounted here: 1070
+  of which water flows: 992 (987 recorded in m3), imported 1000x to 1025x too small
+     900  Water in m3 (off by 1000x)
+      82  Water, fresh in m3 (off by 1000x)
+       5  Water in l (off by 1000x)
+       4  Water, saline in m3 (off by 1025x)
+       1  Treated drinking water, at plant in m3 (off by 1000x)
+FEDEFL Methane alternate unit: 1.82 m3 per kg
+  at 0 °C, 1 atm: ideal gas 1.3971, real gas (Z = 0.9976) 1.3938 = 1.39 m3 per kg; FEDEFL is +31%
+  at 15 °C, 1 atm: ideal gas 1.4738, real gas (Z = 0.998) 1.4709 = 1.47 m3 per kg; FEDEFL is +24%
+FEDEFL Oil sand: 0.0225 kg per MJ = 44.4 MJ per kg (bitumen); mined oil sand at 10% bitumen gets 10x too much energy
+FEDEFL Uranium ore: 2e-06 kg per MJ = 500000 MJ per kg (uranium in LWR); ore at 1110 MJ per kg (openLCA mapping) gets 450.5x, about 450x, too much energy
