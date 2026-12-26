@@ -8,6 +8,8 @@ What it checks:
 - uslci/count_bug4.py and uslci/fedefl_usage.py reproduce the committed
   bug4_count_fy24q1.txt and fedefl_factor_usage_fy24q1.txt exactly;
 - fedefl/check_mappings.py reproduces fedefl/mapping_results.txt exactly;
+- with both --uslci and --fedefl, tools/findings_numbers.py reproduces
+  findings_numbers.txt (every number in the README findings and layout tables);
 - every multiplier in bw2io/units_table_results.csv matches the
   DEFAULT_UNITS_CONVERSION table it was computed from;
 - with --bw2io-units-now, which flagged rows a later bw2io has changed.
@@ -76,6 +78,12 @@ def main(argv=None) -> int:
     if a.fedefl:
         ok &= same_output("fedefl/check_mappings.py", a.fedefl / "fedelemflowlist" / "flowmapping",
                           "fedefl/mapping_results.txt")
+    if a.uslci and a.fedefl:
+        out = subprocess.run([sys.executable, "-I", str(ROOT / "tools/findings_numbers.py"),
+                              "--uslci", str(a.uslci), "--fedefl", str(a.fedefl)], capture_output=True)
+        good = out.returncode == 0 and out.stdout == (ROOT / "findings_numbers.txt").read_bytes()
+        print(f"{'ok  ' if good else 'FAIL'} findings_numbers.txt reproduced by tools/findings_numbers.py")
+        ok &= good
     if a.bw2io_units:
         table = units_table(a.bw2io_units)
         rows = list(csv.DictReader((ROOT / "bw2io/units_table_results.csv").open(encoding="utf-8")))
